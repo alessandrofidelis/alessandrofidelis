@@ -6,11 +6,7 @@ Hi there 👋
 + 🖥️ Currently studying C#, .NET, ASP.NET Core, SQL Server , APIs REST , Git e GitHub aiming to become a Back end Developer.
 + 😎 Always looking to learn more every day.
 
-<div>
-  <a href="https://github.com/alessandrofidelis">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=alessandrofidelis&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alessandrofidelis&layout=compact&langs_count=16&theme=tokyonight"/>
-</div>
+
 
 <div style="display: inline_block"><br>
   <img align="center" alt="Jean-Html5" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original-wordmark.svg" />
