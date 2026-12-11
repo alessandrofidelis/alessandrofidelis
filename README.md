@@ -10,7 +10,7 @@ Atualmente estou desenvolvendo minhas habilidades em C#, .NET e desenvolvimento 
 
 ## 🛠️ Tecnologias e ferramentas
 
-\<div>   \<img src="[https://skillicons.dev/icons?i=cs,dotnet,visualstudio,vscode,git,github,sqlserver](https://skillicons.dev/icons?i=cs,dotnet,visualstudio,vscode,git,github,sqlserver)" /> \</div>
+\<div>   \<img src="[https://skillicons.dev/icons?i=cs,dotnet,visualstudio,vscode,git,github,sqlserver] (https://skillicons.dev/icons?i=cs,dotnet,visualstudio,vscode,git,github,sqlserver)" /> \</div>
 
 ### 📚 Conhecimentos
 
